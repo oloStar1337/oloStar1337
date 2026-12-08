@@ -4,11 +4,7 @@
 
 **GPU & Systems R&D** — DirectX 12 compatibility layers, 8 GB VRAM paging & RDNA 2 performance tuning.
 
-![Rust](https://img.shields.io/badge/Rust-181717?style=flat-square&logo=rust&logoColor=white)
-![DirectX 12](https://img.shields.io/badge/DirectX_12-107C10?style=flat-square&logo=xbox&logoColor=white)
-![AMD RDNA 2](https://img.shields.io/badge/AMD_RDNA_2-ED1C24?style=flat-square&logo=amd&logoColor=white)
-![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-24292F?style=flat-square&logo=powershell&logoColor=white)
+![Rust · DirectX 12 · AMD RDNA 2 · Windows 11 · PowerShell](./badges.svg)
 
 </div>
 
