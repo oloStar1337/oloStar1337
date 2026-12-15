@@ -14,7 +14,7 @@
 
 | Project | Contribution | Impact |
 | :--- | :--- | :--- |
-| [**`oloStar1337/ant-manager`**](https://github.com/oloStar1337/ant-manager) | **Native Windows Manager (Rust / egui / GLSL)** · [v0.6.0](https://github.com/oloStar1337/ant-manager/releases/tag/v0.6.0) · MIT | Single ~8.3 MB native binary for Antigravity: multi-account switching, live Gemini & Claude/GPT quotas, configurable auto-switch, local HTTP/SOCKS5 auth proxy relay, built-in binary/JS patcher & watchdog, Win32 ClearType tray menu, and EN/RU Liquid Glass UI. |
+| [**`oloStar1337/ant-manager`**](https://github.com/oloStar1337/ant-manager) | **Native Windows Manager (Rust / egui / GLSL)** · [v0.6.1](https://github.com/oloStar1337/ant-manager/releases/tag/v0.6.1) · MIT | Single ~8.3 MB native binary for Antigravity: multi-account switching, live Gemini & Claude/GPT quotas, configurable auto-switch, local HTTP/SOCKS5 auth proxy relay, built-in binary/JS patcher & watchdog, Win32 ClearType tray menu, and EN/RU Liquid Glass UI. |
 | [**`oloStar1337/larp-amd`**](https://github.com/oloStar1337/larp-amd) | **RX 6600 XT 8 GB R&D Fork** | Custom low-overhead build & telemetry suite targeting stable 1080p/30 FPS without Frame Generation, keeping 100% shader/pipeline cache compatibility. |
 
 ---
