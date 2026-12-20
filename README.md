@@ -14,7 +14,7 @@
 
 | Project | Contribution | Impact |
 | :--- | :--- | :--- |
-| [**`oloStar1337/vice8`**](https://github.com/oloStar1337/vice8) | **D3D12 Compatibility Layer & Native WebView2 Launcher (Rust / `tao` + `wry`)** · [v1.1.0](https://github.com/oloStar1337/vice8/releases/tag/v1.1.0) · GPL-3.0 | Standalone Zen 4 runner tuned for 8 GB RDNA 2 GPUs (`cardmem` pressure unwind, `exact_chain`, conservative `EARLY_DEPTH`, BLAS prefix indexing) paired with a `1.3 MB` frameless glassmorphism launcher (4 themes synced to `F9`/`F10`, live `RU`/`EN`, Mods Manager, PC Check & GitHub updater). |
+| [**`oloStar1337/vice8`**](https://github.com/oloStar1337/vice8) | **D3D12 Compatibility Layer & Native WebView2 Launcher (Rust / `tao` + `wry`)** · [v1.2.0](https://github.com/oloStar1337/vice8/releases/tag/v1.2.0) · GPL-3.0 | Standalone Zen 4 runner tuned for 8 GB RDNA 2 GPUs (`cardmem` pressure unwind, `exact_chain`, conservative `EARLY_DEPTH`, BLAS prefix indexing) paired with a `1.55 MB` frameless launcher featuring custom `VI` branding, 4 live themes synced to `F9`/`F10`, `RU`/`EN`, **Mod Browser** (12 curated mods + live GitHub search + 1-click install), **Save Manager** (ZIP backups & auto-backup restore), PC Check & GitHub updater. |
 | [**`oloStar1337/ant-manager`**](https://github.com/oloStar1337/ant-manager) | **Native Windows Manager (Rust / egui / GLSL)** · [v0.6.1](https://github.com/oloStar1337/ant-manager/releases/tag/v0.6.1) · MIT | Single ~8.3 MB native binary for Antigravity: multi-account switching, live Gemini & Claude/GPT quotas, configurable auto-switch, local HTTP/SOCKS5 auth proxy relay, built-in binary/JS patcher & watchdog, Win32 ClearType tray menu, and EN/RU Liquid Glass UI. |
 
 ---
