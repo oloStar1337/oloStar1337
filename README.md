@@ -4,7 +4,7 @@
 
 **GPU & Systems R&D** — DirectX 12 compatibility layers, 8 GB VRAM paging & RDNA 2 performance tuning.
 
-![Rust · DirectX 12 · AMD RDNA 2 · Windows 11 · PowerShell](./badges.svg)
+![Rust · DirectX 12 · AMD RDNA 2 · Windows 11 · WebView2](./badges.svg)
 
 </div>
 
@@ -14,17 +14,17 @@
 
 | Project | Contribution | Impact |
 | :--- | :--- | :--- |
+| [**`oloStar1337/vice8`**](https://github.com/oloStar1337/vice8) | **D3D12 Compatibility Layer & Native WebView2 Launcher (Rust / `tao` + `wry`)** · [v1.1.0](https://github.com/oloStar1337/vice8/releases/tag/v1.1.0) · GPL-3.0 | Standalone Zen 4 runner tuned for 8 GB RDNA 2 GPUs (`cardmem` pressure unwind, `exact_chain`, conservative `EARLY_DEPTH`, BLAS prefix indexing) paired with a `1.3 MB` frameless glassmorphism launcher (4 themes synced to `F9`/`F10`, live `RU`/`EN`, Mods Manager, PC Check & GitHub updater). |
 | [**`oloStar1337/ant-manager`**](https://github.com/oloStar1337/ant-manager) | **Native Windows Manager (Rust / egui / GLSL)** · [v0.6.1](https://github.com/oloStar1337/ant-manager/releases/tag/v0.6.1) · MIT | Single ~8.3 MB native binary for Antigravity: multi-account switching, live Gemini & Claude/GPT quotas, configurable auto-switch, local HTTP/SOCKS5 auth proxy relay, built-in binary/JS patcher & watchdog, Win32 ClearType tray menu, and EN/RU Liquid Glass UI. |
-| [**`oloStar1337/larp-amd`**](https://github.com/oloStar1337/larp-amd) | **RX 6600 XT 8 GB R&D Fork** | Custom low-overhead build & telemetry suite targeting stable 1080p/30 FPS without Frame Generation, keeping 100% shader/pipeline cache compatibility. |
 
 ---
 
 ### Focus Areas
 
 - **VRAM & Memory Management** — WDDM residency prioritization, streaming pool budgets, and 8 GB card stability under heavy D3D12 workloads.
-- **CPU / Submission Bottlenecks** — Profiling draw-call overhead, lock-free command submission paths, and allocator contention.
+- **CPU / Shader Bottlenecks** — Draw-call overhead profiling, lock-free submission paths, RDNA 2 Wave32 & `EARLY_DEPTH` shader passes.
 - **Telemetry & Reproducible Benchmarks** — Automated frame-time, shared-VRAM spill, and log diagnostics for A/B testing engine patches.
-- **Native Windows Tooling in Rust** — Zero-dependency desktop apps (`egui`, GLSL shaders, Win32 FFI, DPAPI encryption, local proxy relays, and binary patching).
+- **Native Windows Tooling in Rust** — Ultra-compact desktop apps (`wry`/WebView2, `egui`, GLSL shaders, Win32 FFI, DPAPI encryption, local proxy relays).
 
 ---
 
